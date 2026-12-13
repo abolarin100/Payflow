@@ -1,0 +1,339 @@
+event_id,event_type,payment_id,merchant,amount_minor,currency,first_attempt_at,attempts,last_response,next_attempt_at,status
+evt_2c993486173e178585a78b07,payment.captured,pay_5625305ce28e7c,Adébáyọ̀ Stores,7440000,NGN,2026-12-08T06:38:28Z,4,401,2026-12-08T08:38:28Z,retrying
+evt_78bfe80f723189799284cd94,payment.failed,pay_811aa22b57d45b,Tèmítọ́pẹ́ Fabrics,2220000,NGN,2026-12-08T06:37:47Z,4,401,2026-12-08T08:37:47Z,retrying
+evt_eb55268089231512568c1439,payment.updated,pay_5625305ce28e7c,Adébáyọ̀ Stores,7440000,NGN,2026-12-08T06:36:15Z,4,401,2026-12-08T08:36:15Z,retrying
+evt_459eb99054fd74a936359473,payment.refunded,pay_ba8b075833dde6,Fúnmiláyọ̀ Bakery,430000,NGN,2026-12-08T06:35:55Z,4,401,2026-12-08T08:35:55Z,retrying
+evt_58c363deacba0f4febc7b7f1,payment.created,pay_5625305ce28e7c,Adébáyọ̀ Stores,7440000,NGN,2026-12-08T06:33:59Z,4,401,2026-12-08T08:33:59Z,retrying
+evt_cb3e4904278b27761b81b699,payment.created,pay_811aa22b57d45b,Tèmítọ́pẹ́ Fabrics,2220000,NGN,2026-12-08T06:33:37Z,4,401,2026-12-08T08:33:37Z,retrying
+evt_ce5376133e20cc7760f72c7e,payment.captured,pay_ba8b075833dde6,Fúnmiláyọ̀ Bakery,430000,NGN,2026-12-08T06:32:26Z,4,401,2026-12-08T08:32:26Z,retrying
+evt_8410fab33775765b0eb1e51d,payment.updated,pay_ba8b075833dde6,Fúnmiláyọ̀ Bakery,430000,NGN,2026-12-08T06:28:04Z,4,401,2026-12-08T08:28:04Z,retrying
+evt_b97b1c6c35ff439a492dca9b,payment.created,pay_ba8b075833dde6,Fúnmiláyọ̀ Bakery,430000,NGN,2026-12-08T06:23:26Z,4,401,2026-12-08T08:23:26Z,retrying
+evt_07ac32f40484273de4665163,payment.updated,pay_0aee8b67aec235,Halima Grains,21610000,NGN,2026-12-08T05:13:27Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_b273e4f13d21df1c9329fb20,payment.created,pay_68d13331dd5b3a,Babatunde Logistics,20520000,NGN,2026-12-08T04:10:31Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_3c1c45b2ede66c21f805bf48,payment.created,pay_0eeab3fceeab13,Emeka Electronics,19850000,NGN,2026-12-08T04:01:50Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_3f2b467a82368d838e292437,payment.updated,pay_ed20da6da70bba,Ifeoma Textiles,19870000,NGN,2026-12-08T03:45:06Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_00d682a8526e6f635ee1a53b,payment.updated,pay_ed20da6da70bba,Ifeoma Textiles,19870000,NGN,2026-12-08T03:38:48Z,4,200,,delivered on attempt 4 (earlier: timeout)
+evt_fd3d3c78dbccd775dd6a2ef5,payment.updated,pay_b2a9e865208cf0,Seun Tech Hub,10320000,NGN,2026-12-08T02:59:55Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_bafcfb36681691955811e4d3,payment.captured,pay_a78ae7a28bb4b3,Adébáyọ̀ Stores,7140000,NGN,2026-12-08T02:56:08Z,6,401,2026-12-08T12:56:08Z,retrying
+evt_b7892356ce997fff2c3cc0d7,payment.captured,pay_dda7934fc38b59,Aisha Kitchen,4720000,NGN,2026-12-08T02:54:37Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_02cfd50a0d62d406ec891955,payment.updated,pay_a78ae7a28bb4b3,Adébáyọ̀ Stores,7140000,NGN,2026-12-08T02:51:31Z,6,401,2026-12-08T12:51:31Z,retrying
+evt_c9306088ff4c201b3bb712c4,payment.captured,pay_e1a51639c10799,Ọlámídé Foods,7290000,NGN,2026-12-08T02:50:57Z,6,401,2026-12-08T12:50:57Z,retrying
+evt_384d77f83db3d6d82f718bde,payment.created,pay_a78ae7a28bb4b3,Adébáyọ̀ Stores,7140000,NGN,2026-12-08T02:49:24Z,6,401,2026-12-08T12:49:24Z,retrying
+evt_8ed556f89590aa85a1481ef1,payment.updated,pay_e1a51639c10799,Ọlámídé Foods,7290000,NGN,2026-12-08T02:45:46Z,6,401,2026-12-08T12:45:46Z,retrying
+evt_080bcc0966268804f9a15282,payment.updated,pay_e1a51639c10799,Ọlámídé Foods,7290000,NGN,2026-12-08T02:43:57Z,6,401,2026-12-08T12:43:57Z,retrying
+evt_cbafa4bf7db563ee61bffc1c,payment.created,pay_e1a51639c10799,Ọlámídé Foods,7290000,NGN,2026-12-08T02:37:15Z,6,401,2026-12-08T12:37:15Z,retrying
+evt_0daefc02182d302fba85de06,payment.created,pay_feb62b0a6ffd54,Seun Tech Hub,13000000,NGN,2026-12-08T02:22:11Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_d9c99476a0379d66bd043fbd,payment.captured,pay_2d9e0954fd8ffc,Tèmítọ́pẹ́ Fabrics,2750000,NGN,2026-12-08T02:01:37Z,6,401,2026-12-08T12:01:37Z,retrying
+evt_9b256dea490add041efd5947,payment.updated,pay_2d9e0954fd8ffc,Tèmítọ́pẹ́ Fabrics,2750000,NGN,2026-12-08T01:59:52Z,6,401,2026-12-08T11:59:52Z,retrying
+evt_b6cafbfd2ad6e9f999a43eb0,payment.created,pay_2d9e0954fd8ffc,Tèmítọ́pẹ́ Fabrics,2750000,NGN,2026-12-08T01:53:58Z,6,401,2026-12-08T11:53:58Z,retrying
+evt_245707180a6eb444868447d5,payment.captured,pay_938850c8487e63,Seun Tech Hub,22730000,NGN,2026-12-08T01:50:13Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_5cebec9a6ed708d97338a4cc,payment.created,pay_2b1cf1e75d6305,Aisha Kitchen,60000,NGN,2026-12-08T01:33:15Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_4f4beebe97fd8aa2e2c25355,payment.captured,pay_ac625769b6cec0,Ọlámídé Foods,18640000,NGN,2026-12-08T00:41:47Z,6,401,2026-12-08T10:41:47Z,retrying
+evt_14aa56b70b63855dbca04116,payment.updated,pay_ac625769b6cec0,Ọlámídé Foods,18640000,NGN,2026-12-08T00:35:25Z,6,401,2026-12-08T10:35:25Z,retrying
+evt_02c61535f4449fa55ca8346a,payment.created,pay_ac625769b6cec0,Ọlámídé Foods,18640000,NGN,2026-12-08T00:31:50Z,6,401,2026-12-08T10:31:50Z,retrying
+evt_2a82c94c751c185b6d578328,payment.refunded,pay_354fbabfb11977,Aisha Kitchen,9380000,NGN,2026-12-08T00:21:47Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_fe3065e412e0373c1ff824af,payment.created,pay_354fbabfb11977,Aisha Kitchen,9380000,NGN,2026-12-08T00:08:01Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_5ae6e03f554c91df40ec55bc,payment.created,pay_004951cad54f85,Ọlámídé Foods,2540000,NGN,2026-12-07T23:40:41Z,6,401,2026-12-08T09:40:41Z,retrying
+evt_310c43b4f8c77cc5ee2dc737,payment.refunded,pay_c8772cc56dea91,Ọlámídé Foods,6240000,NGN,2026-12-07T22:52:23Z,6,401,2026-12-08T08:52:23Z,retrying
+evt_4c489cee338a9ce0d976ab8a,payment.captured,pay_c8772cc56dea91,Ọlámídé Foods,6240000,NGN,2026-12-07T22:44:00Z,6,401,2026-12-08T08:44:00Z,retrying
+evt_6eff1257fd7054b9714480d5,payment.updated,pay_56053fa718f68d,Chukwuemeka Motors,24470000,NGN,2026-12-07T22:43:08Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_45e01bc289c2670dae906f4a,payment.updated,pay_c8772cc56dea91,Ọlámídé Foods,6240000,NGN,2026-12-07T22:36:02Z,6,401,2026-12-08T08:36:02Z,retrying
+evt_c366bf7fcfe9fa6f09e6c48b,payment.created,pay_c8772cc56dea91,Ọlámídé Foods,6240000,NGN,2026-12-07T22:28:38Z,6,401,2026-12-08T08:28:38Z,retrying
+evt_7f72871aad78df4941f0a2dc,payment.created,pay_dc4da562df160a,Chukwuemeka Motors,4370000,NGN,2026-12-07T22:24:20Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_a9af917128984b14e0f11e9e,payment.captured,pay_7c64fdb217f1a8,Adébáyọ̀ Stores,5990000,NGN,2026-12-07T22:15:53Z,6,401,2026-12-08T08:15:53Z,retrying
+evt_2c0f5b28034fd9cca42a3d2a,payment.updated,pay_7c64fdb217f1a8,Adébáyọ̀ Stores,5990000,NGN,2026-12-07T22:09:29Z,6,401,2026-12-08T08:09:29Z,retrying
+evt_f0a584d9ee5d0fb1027d1dee,payment.created,pay_7c64fdb217f1a8,Adébáyọ̀ Stores,5990000,NGN,2026-12-07T22:07:28Z,6,401,2026-12-08T08:07:28Z,retrying
+evt_4181be71499e2737083dcaa9,payment.updated,pay_443892d36ed530,Aisha Kitchen,17650000,NGN,2026-12-07T21:58:47Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_dd38aa9723064d5ff64476d4,payment.captured,pay_bef82ffe315e1f,Ọlámídé Foods,10500000,NGN,2026-12-07T20:10:35Z,7,401,2026-12-08T20:10:35Z,retrying
+evt_897ee03a9336471be998285e,payment.failed,pay_3e22d227d508ec,Ìbàdàn Prints,3130000,NGN,2026-12-07T20:04:47Z,7,401,2026-12-08T20:04:47Z,retrying
+evt_99406a6e286d2c7a3c7160ea,payment.updated,pay_3e22d227d508ec,Ìbàdàn Prints,3130000,NGN,2026-12-07T20:04:02Z,7,401,2026-12-08T20:04:02Z,retrying
+evt_64287f6b3ec774981a88b1f0,payment.updated,pay_bef82ffe315e1f,Ọlámídé Foods,10500000,NGN,2026-12-07T20:03:46Z,7,401,2026-12-08T20:03:46Z,retrying
+evt_6e54bf93f4fa17a3ed38440d,payment.captured,pay_8fb3ea22b47920,Tèmítọ́pẹ́ Fabrics,11790000,NGN,2026-12-07T20:02:49Z,7,401,2026-12-08T20:02:49Z,retrying
+evt_dfcc884b0d00590dbd8e42d1,payment.updated,pay_8fb3ea22b47920,Tèmítọ́pẹ́ Fabrics,11790000,NGN,2026-12-07T20:00:01Z,7,401,2026-12-08T20:00:01Z,retrying
+evt_77f4075173f3bd5889c13546,payment.created,pay_3e22d227d508ec,Ìbàdàn Prints,3130000,NGN,2026-12-07T19:59:22Z,7,401,2026-12-08T19:59:22Z,retrying
+evt_2921d44ea539d1bc8c39f54e,payment.updated,pay_8fb3ea22b47920,Tèmítọ́pẹ́ Fabrics,11790000,NGN,2026-12-07T19:58:17Z,7,401,2026-12-08T19:58:17Z,retrying
+evt_ed1b97d5059a72e5b8a176fc,payment.updated,pay_bef82ffe315e1f,Ọlámídé Foods,10500000,NGN,2026-12-07T19:55:49Z,7,401,2026-12-08T19:55:49Z,retrying
+evt_5f48d9d175ec9439a25ec89a,payment.created,pay_8fb3ea22b47920,Tèmítọ́pẹ́ Fabrics,11790000,NGN,2026-12-07T19:53:45Z,7,401,2026-12-08T19:53:45Z,retrying
+evt_1a8edf66e8f918f1501fd66a,payment.created,pay_bef82ffe315e1f,Ọlámídé Foods,10500000,NGN,2026-12-07T19:52:45Z,7,401,2026-12-08T19:52:45Z,retrying
+evt_a2e8ba972eeb040c303057ad,payment.updated,pay_a5da8235d1d9ed,Seun Tech Hub,18270000,NGN,2026-12-07T19:44:13Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_ed8c97bab0694a10bad06d00,payment.refunded,pay_b15b38c58a5622,Ìbàdàn Prints,21010000,NGN,2026-12-07T18:43:51Z,7,401,2026-12-08T18:43:51Z,retrying
+evt_cb40dae90281b434c7171982,payment.failed,pay_f594fd1a4d4337,Fúnmiláyọ̀ Bakery,8670000,NGN,2026-12-07T18:41:40Z,7,401,2026-12-08T18:41:40Z,retrying
+evt_3b02e922794f3bf09d177917,payment.captured,pay_b15b38c58a5622,Ìbàdàn Prints,21010000,NGN,2026-12-07T18:36:29Z,7,401,2026-12-08T18:36:29Z,retrying
+evt_c2057fd8e56ef337ecf5df12,payment.updated,pay_f594fd1a4d4337,Fúnmiláyọ̀ Bakery,8670000,NGN,2026-12-07T18:32:58Z,7,401,2026-12-08T18:32:58Z,retrying
+evt_1fd44d0fd4c557b145f332dd,payment.updated,pay_b15b38c58a5622,Ìbàdàn Prints,21010000,NGN,2026-12-07T18:32:48Z,7,401,2026-12-08T18:32:48Z,retrying
+evt_568e5656069fe37af90a8d50,payment.created,pay_b15b38c58a5622,Ìbàdàn Prints,21010000,NGN,2026-12-07T18:29:49Z,7,401,2026-12-08T18:29:49Z,retrying
+evt_ce3dce3a5f590a5fcce810ce,payment.created,pay_f594fd1a4d4337,Fúnmiláyọ̀ Bakery,8670000,NGN,2026-12-07T18:28:21Z,7,401,2026-12-08T18:28:21Z,retrying
+evt_3fb6b157870164edc4cfdd4f,payment.failed,pay_a2f9e4a4b90f0e,Ìbàdàn Prints,17400000,NGN,2026-12-07T18:25:39Z,7,401,2026-12-08T18:25:39Z,retrying
+evt_1e627be277155774d805802f,payment.updated,pay_a2f9e4a4b90f0e,Ìbàdàn Prints,17400000,NGN,2026-12-07T18:21:04Z,7,401,2026-12-08T18:21:04Z,retrying
+evt_5431269d3d51a02bb8c1c137,payment.created,pay_a2f9e4a4b90f0e,Ìbàdàn Prints,17400000,NGN,2026-12-07T18:15:23Z,7,401,2026-12-08T18:15:23Z,retrying
+evt_4c12aec0b9ac27a44641b153,payment.captured,pay_c72ada98a6f665,Ìbàdàn Prints,24020000,NGN,2026-12-07T17:57:29Z,7,401,2026-12-08T17:57:29Z,retrying
+evt_051798c732b5c55e590137b6,payment.updated,pay_c72ada98a6f665,Ìbàdàn Prints,24020000,NGN,2026-12-07T17:49:27Z,7,401,2026-12-08T17:49:27Z,retrying
+evt_c506346c2f7058d061648c7e,payment.created,pay_c72ada98a6f665,Ìbàdàn Prints,24020000,NGN,2026-12-07T17:48:35Z,7,401,2026-12-08T17:48:35Z,retrying
+evt_f3312f7c890294d3d0fdb5a4,payment.captured,pay_5eefed8345afcd,Tèmítọ́pẹ́ Fabrics,19400000,NGN,2026-12-07T17:27:54Z,7,401,2026-12-08T17:27:54Z,retrying
+evt_acecf465ad4b9b8ba1985cc5,payment.captured,pay_3c0cf5a459a2cf,Tèmítọ́pẹ́ Fabrics,18370000,NGN,2026-12-07T17:23:25Z,7,401,2026-12-08T17:23:25Z,retrying
+evt_844a163f0e7bdeef86acaf57,payment.updated,pay_5eefed8345afcd,Tèmítọ́pẹ́ Fabrics,19400000,NGN,2026-12-07T17:21:16Z,7,401,2026-12-08T17:21:16Z,retrying
+evt_8b5ec140c9913a1848f7e769,payment.updated,pay_3c0cf5a459a2cf,Tèmítọ́pẹ́ Fabrics,18370000,NGN,2026-12-07T17:19:32Z,7,401,2026-12-08T17:19:32Z,retrying
+evt_dca35d2f82dea0d4df640f81,payment.created,pay_5eefed8345afcd,Tèmítọ́pẹ́ Fabrics,19400000,NGN,2026-12-07T17:18:06Z,7,401,2026-12-08T17:18:06Z,retrying
+evt_c36d5a62fc6f2357d6d9031e,payment.updated,pay_3c0cf5a459a2cf,Tèmítọ́pẹ́ Fabrics,18370000,NGN,2026-12-07T17:15:55Z,7,401,2026-12-08T17:15:55Z,retrying
+evt_0d23917891aabe908b1cfa06,payment.created,pay_3c0cf5a459a2cf,Tèmítọ́pẹ́ Fabrics,18370000,NGN,2026-12-07T17:13:50Z,7,401,2026-12-08T17:13:50Z,retrying
+evt_6a14fba2989de8662d6157ac,payment.created,pay_302f686be9325b,Ìbàdàn Prints,6480000,NGN,2026-12-07T17:05:28Z,7,401,2026-12-08T17:05:28Z,retrying
+evt_49592296e61a971742fd58a6,payment.failed,pay_680559b2789629,Ìbàdàn Prints,11170000,NGN,2026-12-07T16:55:02Z,7,401,2026-12-08T16:55:02Z,retrying
+evt_03b8e28677d172c746f5827a,payment.refunded,pay_e8a1a23c6beaec,Zainab Beauty,17750000,NGN,2026-12-07T16:53:14Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_f26cfd714d3b3118bd9e6bef,payment.created,pay_680559b2789629,Ìbàdàn Prints,11170000,NGN,2026-12-07T16:49:14Z,7,401,2026-12-08T16:49:14Z,retrying
+evt_e905afd2df864b6e06b148de,payment.failed,pay_b1da89678b9747,Adébáyọ̀ Stores,270000,NGN,2026-12-07T15:36:56Z,7,401,2026-12-08T15:36:56Z,retrying
+evt_98c0ba8aa6eeca4c44e0b022,payment.created,pay_b1da89678b9747,Adébáyọ̀ Stores,270000,NGN,2026-12-07T15:34:30Z,7,401,2026-12-08T15:34:30Z,retrying
+evt_eb0dc5988e8aec2865f0a28c,payment.captured,pay_302422b10ee653,Fúnmiláyọ̀ Bakery,5260000,NGN,2026-12-07T15:19:55Z,7,401,2026-12-08T15:19:55Z,retrying
+evt_65baddd9fe17ad81feb52c5e,payment.updated,pay_302422b10ee653,Fúnmiláyọ̀ Bakery,5260000,NGN,2026-12-07T15:15:54Z,7,401,2026-12-08T15:15:54Z,retrying
+evt_94d772fea2f4fd3202e1ef66,payment.created,pay_302422b10ee653,Fúnmiláyọ̀ Bakery,5260000,NGN,2026-12-07T15:14:38Z,7,401,2026-12-08T15:14:38Z,retrying
+evt_9f51b8b2f07f93fe957ecab9,payment.captured,pay_99573d8f17d343,Fúnmiláyọ̀ Bakery,1820000,NGN,2026-12-07T13:44:16Z,7,401,2026-12-08T13:44:16Z,retrying
+evt_c4f18b866f3a5c817359a468,payment.updated,pay_99573d8f17d343,Fúnmiláyọ̀ Bakery,1820000,NGN,2026-12-07T13:43:26Z,7,401,2026-12-08T13:43:26Z,retrying
+evt_2cd9afb111dd71e68f97b4f5,payment.created,pay_99573d8f17d343,Fúnmiláyọ̀ Bakery,1820000,NGN,2026-12-07T13:41:36Z,7,401,2026-12-08T13:41:36Z,retrying
+evt_770e2c7e644853ad2b30000d,payment.captured,pay_102d89946f2cf0,Ìbàdàn Prints,24590000,NGN,2026-12-07T13:27:08Z,7,401,2026-12-08T13:27:08Z,retrying
+evt_08d0611a4b01ab30cebf53dd,payment.updated,pay_102d89946f2cf0,Ìbàdàn Prints,24590000,NGN,2026-12-07T13:24:51Z,7,401,2026-12-08T13:24:51Z,retrying
+evt_7465e420920deb0ee0acecb9,payment.created,pay_102d89946f2cf0,Ìbàdàn Prints,24590000,NGN,2026-12-07T13:17:17Z,7,401,2026-12-08T13:17:17Z,retrying
+evt_312afc003f5202ce4e3e0f49,payment.captured,pay_8ed0b49d8bafa4,Adébáyọ̀ Stores,3670000,NGN,2026-12-07T13:15:14Z,7,401,2026-12-08T13:15:14Z,retrying
+evt_5c1304f70e7d059836ff8c8f,payment.updated,pay_8ed0b49d8bafa4,Adébáyọ̀ Stores,3670000,NGN,2026-12-07T13:06:37Z,7,401,2026-12-08T13:06:37Z,retrying
+evt_e7c5aa0b72ba25c47721b3b8,payment.captured,pay_7d2687f442860d,Adébáyọ̀ Stores,13190000,NGN,2026-12-07T13:06:11Z,7,401,2026-12-08T13:06:11Z,retrying
+evt_afa6e64ff9ddf465a0f60fbf,payment.created,pay_8ed0b49d8bafa4,Adébáyọ̀ Stores,3670000,NGN,2026-12-07T13:06:11Z,7,401,2026-12-08T13:06:11Z,retrying
+evt_7f07dd45bd2b3450575ff316,payment.updated,pay_7d2687f442860d,Adébáyọ̀ Stores,13190000,NGN,2026-12-07T12:58:17Z,7,401,2026-12-08T12:58:17Z,retrying
+evt_7fc5140879b1df61eed613f6,payment.created,pay_7876319c01a737,Ọlámídé Foods,16260000,NGN,2026-12-07T12:58:01Z,7,401,2026-12-08T12:58:01Z,retrying
+evt_86ec15ea00acfccc3043a667,payment.updated,pay_7d2687f442860d,Adébáyọ̀ Stores,13190000,NGN,2026-12-07T12:56:39Z,7,401,2026-12-08T12:56:39Z,retrying
+evt_800edd292cfb669325f20efe,payment.created,pay_7d2687f442860d,Adébáyọ̀ Stores,13190000,NGN,2026-12-07T12:54:04Z,7,401,2026-12-08T12:54:04Z,retrying
+evt_aa3b20944491b14b854aeb13,payment.updated,pay_737036151d486c,Kelechi Farms,22460000,NGN,2026-12-07T11:09:22Z,4,200,,delivered on attempt 4 (earlier: timeout)
+evt_1b2db91f9c1e7a5e1af81198,payment.created,pay_9b0c3638b45085,Seun Tech Hub,16260000,NGN,2026-12-07T11:04:07Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_045621cfc7c671121de1a73d,payment.captured,pay_61c9751a0b6e1d,Fúnmiláyọ̀ Bakery,4210000,NGN,2026-12-07T10:14:48Z,7,401,2026-12-08T10:14:48Z,retrying
+evt_7b119a0bbbb3ace82bf4f9b1,payment.updated,pay_61c9751a0b6e1d,Fúnmiláyọ̀ Bakery,4210000,NGN,2026-12-07T10:10:56Z,7,401,2026-12-08T10:10:56Z,retrying
+evt_5846005c96b028ef46e7a2f8,payment.created,pay_61c9751a0b6e1d,Fúnmiláyọ̀ Bakery,4210000,NGN,2026-12-07T10:06:29Z,7,401,2026-12-08T10:06:29Z,retrying
+evt_c4d2f340fb151347a905d151,payment.captured,pay_9544f654aa5709,Adébáyọ̀ Stores,21020000,NGN,2026-12-07T09:01:36Z,7,401,2026-12-08T09:01:36Z,retrying
+evt_2faf9e866f566618328e3a3f,payment.updated,pay_9544f654aa5709,Adébáyọ̀ Stores,21020000,NGN,2026-12-07T08:52:49Z,7,401,2026-12-08T08:52:49Z,retrying
+evt_2a0f96451fbead121bb11d10,payment.created,pay_9544f654aa5709,Adébáyọ̀ Stores,21020000,NGN,2026-12-07T08:47:45Z,7,401,2026-12-08T08:47:45Z,retrying
+evt_2210ef5b2e6dcfea4d638f1b,payment.captured,pay_cadd3a855e0ed4,Ọlámídé Foods,11770000,NGN,2026-12-07T08:33:30Z,7,401,2026-12-08T08:33:30Z,retrying
+evt_50c775ecfacee43684da270c,payment.updated,pay_cadd3a855e0ed4,Ọlámídé Foods,11770000,NGN,2026-12-07T08:32:13Z,7,401,2026-12-08T08:32:13Z,retrying
+evt_267b6a84c49144ad5b963fbc,payment.created,pay_cadd3a855e0ed4,Ọlámídé Foods,11770000,NGN,2026-12-07T08:26:21Z,7,401,2026-12-08T08:26:21Z,retrying
+evt_3b80ecd87182e16e61b66cce,payment.captured,pay_f343c6de4a1673,Fúnmiláyọ̀ Bakery,14450000,NGN,2026-12-07T08:14:18Z,7,401,2026-12-08T08:14:18Z,retrying
+evt_e3e9b24c2d585c44c00d6ffd,payment.updated,pay_f343c6de4a1673,Fúnmiláyọ̀ Bakery,14450000,NGN,2026-12-07T08:05:22Z,7,401,2026-12-08T08:05:22Z,retrying
+evt_205c444530a940409ba1afdc,payment.created,pay_f343c6de4a1673,Fúnmiláyọ̀ Bakery,14450000,NGN,2026-12-07T08:03:09Z,7,401,2026-12-08T08:03:09Z,retrying
+evt_f31d782043fcdffe9482e205,payment.captured,pay_e7841223282e7f,Ifeoma Textiles,2500000,NGN,2026-12-07T07:20:16Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_4df022bfe8d2bd4d2bc22085,payment.created,pay_e7841223282e7f,Ifeoma Textiles,2500000,NGN,2026-12-07T07:15:28Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_0fdca11f7a5fc39ba1d4d248,payment.failed,pay_0936a286ef8899,Ìbàdàn Prints,14540000,NGN,2026-12-07T06:59:52Z,8,401,2026-12-09T06:59:52Z,retrying
+evt_0b68b55507e174d3769e3d8e,payment.updated,pay_0936a286ef8899,Ìbàdàn Prints,14540000,NGN,2026-12-07T06:55:19Z,8,401,2026-12-09T06:55:19Z,retrying
+evt_da6f19c26eb88d2ef70e2ab5,payment.created,pay_0936a286ef8899,Ìbàdàn Prints,14540000,NGN,2026-12-07T06:52:46Z,8,401,2026-12-09T06:52:46Z,retrying
+evt_251ef522f5a932a8905bc9cc,payment.refunded,pay_56c4904d84f1e3,Babatunde Logistics,820000,NGN,2026-12-07T06:29:42Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_ac9efc0628e7664a816180ba,payment.refunded,pay_495e5f076c13da,Aisha Kitchen,14320000,NGN,2026-12-07T05:57:50Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_c9d815975359ce030e8b8706,payment.captured,pay_dba18cd71c39fb,Adébáyọ̀ Stores,7520000,NGN,2026-12-07T05:23:38Z,8,401,2026-12-09T05:23:38Z,retrying
+evt_119703d1ab4a656fef8bc41c,payment.updated,pay_dba18cd71c39fb,Adébáyọ̀ Stores,7520000,NGN,2026-12-07T05:16:38Z,8,401,2026-12-09T05:16:38Z,retrying
+evt_f2dece881a15e97cc278023d,payment.updated,pay_dba18cd71c39fb,Adébáyọ̀ Stores,7520000,NGN,2026-12-07T05:08:37Z,8,401,2026-12-09T05:08:37Z,retrying
+evt_05486f3a88c934c2857bcc9a,payment.created,pay_dba18cd71c39fb,Adébáyọ̀ Stores,7520000,NGN,2026-12-07T05:05:31Z,8,401,2026-12-09T05:05:31Z,retrying
+evt_1ed002f43db00b1dd0721190,payment.failed,pay_d94ffe963f882f,Fúnmiláyọ̀ Bakery,20870000,NGN,2026-12-07T04:21:52Z,8,401,2026-12-09T04:21:52Z,retrying
+evt_eafa57a9eafd522bafff8be1,payment.updated,pay_2a908f0f929aa2,Chukwuemeka Motors,11290000,NGN,2026-12-07T04:18:10Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_c1ef92d913efe5720998921b,payment.updated,pay_d94ffe963f882f,Fúnmiláyọ̀ Bakery,20870000,NGN,2026-12-07T04:16:20Z,8,401,2026-12-09T04:16:20Z,retrying
+evt_03bcc060c3affcbb9bd3400b,payment.created,pay_d94ffe963f882f,Fúnmiláyọ̀ Bakery,20870000,NGN,2026-12-07T04:11:00Z,8,401,2026-12-09T04:11:00Z,retrying
+evt_36c37a52c5c96049ab732e2b,payment.refunded,pay_c86302a3ea1858,Ọlámídé Foods,23670000,NGN,2026-12-07T03:52:19Z,8,401,2026-12-09T03:52:19Z,retrying
+evt_69f465eba89578c6e8c6153b,payment.captured,pay_c86302a3ea1858,Ọlámídé Foods,23670000,NGN,2026-12-07T03:50:13Z,8,401,2026-12-09T03:50:13Z,retrying
+evt_6645a0c66aeab752f3aa11f9,payment.refunded,pay_89519e1d5ecd8d,Adébáyọ̀ Stores,1370000,NGN,2026-12-07T03:43:26Z,8,401,2026-12-09T03:43:26Z,retrying
+evt_c876a906f14a302aa197fc11,payment.captured,pay_89519e1d5ecd8d,Adébáyọ̀ Stores,1370000,NGN,2026-12-07T03:42:30Z,8,401,2026-12-09T03:42:30Z,retrying
+evt_314df393daa4ee1bad4ff827,payment.updated,pay_c86302a3ea1858,Ọlámídé Foods,23670000,NGN,2026-12-07T03:41:43Z,8,401,2026-12-09T03:41:43Z,retrying
+evt_e630adf09e9590d785bffd1f,payment.captured,pay_f1eea74bdfb416,Adébáyọ̀ Stores,24270000,NGN,2026-12-07T03:37:50Z,8,401,2026-12-09T03:37:50Z,retrying
+evt_f4d4e2b2b427c179ee794750,payment.created,pay_c86302a3ea1858,Ọlámídé Foods,23670000,NGN,2026-12-07T03:36:26Z,8,401,2026-12-09T03:36:26Z,retrying
+evt_931eccca809f0d21b6f1c9f0,payment.updated,pay_89519e1d5ecd8d,Adébáyọ̀ Stores,1370000,NGN,2026-12-07T03:34:24Z,8,401,2026-12-09T03:34:24Z,retrying
+evt_0a1e660891b00ce64988e133,payment.created,pay_89519e1d5ecd8d,Adébáyọ̀ Stores,1370000,NGN,2026-12-07T03:33:32Z,8,401,2026-12-09T03:33:32Z,retrying
+evt_dd718ab8b4b8bee08c2267f4,payment.updated,pay_f1eea74bdfb416,Adébáyọ̀ Stores,24270000,NGN,2026-12-07T03:29:44Z,8,401,2026-12-09T03:29:44Z,retrying
+evt_a2eca372ec7a58ab85f56414,payment.created,pay_f1eea74bdfb416,Adébáyọ̀ Stores,24270000,NGN,2026-12-07T03:22:42Z,8,401,2026-12-09T03:22:42Z,retrying
+evt_ef8a7b75ad3129b48501d0ff,payment.captured,pay_2c403453b1e679,Fúnmiláyọ̀ Bakery,13590000,NGN,2026-12-07T02:06:05Z,8,401,2026-12-09T02:06:05Z,retrying
+evt_5e81a30e4b1891d551432f3e,payment.updated,pay_2c403453b1e679,Fúnmiláyọ̀ Bakery,13590000,NGN,2026-12-07T02:03:02Z,8,401,2026-12-09T02:03:02Z,retrying
+evt_94e9afff1b585646039b3422,payment.created,pay_2c403453b1e679,Fúnmiláyọ̀ Bakery,13590000,NGN,2026-12-07T02:01:34Z,8,401,2026-12-09T02:01:34Z,retrying
+evt_8f3f8088d77daf2f74c110eb,payment.created,pay_28717a75cd8787,Kelechi Farms,14310000,NGN,2026-12-07T01:29:49Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_50b727633017e84b125e9d72,payment.captured,pay_a1d8b74e401e00,Tèmítọ́pẹ́ Fabrics,21890000,NGN,2026-12-07T01:08:22Z,8,401,2026-12-09T01:08:22Z,retrying
+evt_c35591e347d29f72943c70f6,payment.captured,pay_aba3b43298151e,Aisha Kitchen,9580000,NGN,2026-12-07T01:06:05Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_f64b75b6a1ec9a15d11e4a91,payment.updated,pay_a1d8b74e401e00,Tèmítọ́pẹ́ Fabrics,21890000,NGN,2026-12-07T01:04:07Z,8,401,2026-12-09T01:04:07Z,retrying
+evt_1082a5b0cdd6fbfc494d1ce0,payment.updated,pay_a1d8b74e401e00,Tèmítọ́pẹ́ Fabrics,21890000,NGN,2026-12-07T01:01:27Z,8,401,2026-12-09T01:01:27Z,retrying
+evt_1c07de0ce2d967f114bda8f1,payment.created,pay_a1d8b74e401e00,Tèmítọ́pẹ́ Fabrics,21890000,NGN,2026-12-07T01:00:43Z,8,401,2026-12-09T01:00:43Z,retrying
+evt_beef66205b555afc9dee3d00,payment.captured,pay_bbc9bf91ce7fcc,Seun Tech Hub,130000,NGN,2026-12-07T00:58:15Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_8b7fe70c56e6ab443a0dc40c,payment.updated,pay_bbc9bf91ce7fcc,Seun Tech Hub,130000,NGN,2026-12-07T00:49:56Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_e25cf256e2df4f8a257aa405,payment.updated,pay_6abc83c4ec34c5,Zainab Beauty,640000,NGN,2026-12-07T00:45:08Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_83b99e5ac1859c76bc56745b,payment.updated,pay_86a9f8a98df7c4,Ifeoma Textiles,5210000,NGN,2026-12-07T00:12:39Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_e902a8e23c5180b3368fc860,payment.created,pay_86a9f8a98df7c4,Ifeoma Textiles,5210000,NGN,2026-12-07T00:11:02Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_603d1aea1180503c1a435eaf,payment.created,pay_8839e040af4e3d,Fúnmiláyọ̀ Bakery,12190000,NGN,2026-12-06T23:02:11Z,8,401,2026-12-08T23:02:11Z,retrying
+evt_5de475b9d2d8073f8663bc75,payment.captured,pay_34415780c19447,Ọlámídé Foods,2060000,NGN,2026-12-06T22:40:26Z,8,401,2026-12-08T22:40:26Z,retrying
+evt_6b0cf2a91e0cefeabdd3e3e4,payment.refunded,pay_12b506bdec9040,Babatunde Logistics,9360000,NGN,2026-12-06T22:34:48Z,4,200,,delivered on attempt 4 (earlier: timeout)
+evt_de2c912551b2e96b3c94e5b4,payment.updated,pay_34415780c19447,Ọlámídé Foods,2060000,NGN,2026-12-06T22:32:11Z,8,401,2026-12-08T22:32:11Z,retrying
+evt_74cab89bd532b134b5f742dc,payment.created,pay_34415780c19447,Ọlámídé Foods,2060000,NGN,2026-12-06T22:31:20Z,8,401,2026-12-08T22:31:20Z,retrying
+evt_c5bcd21bbc4ad3d101f14dc5,payment.updated,pay_12b506bdec9040,Babatunde Logistics,9360000,NGN,2026-12-06T22:18:01Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_2e7df9bef0ebb73b15ed76cc,payment.created,pay_12b506bdec9040,Babatunde Logistics,9360000,NGN,2026-12-06T22:12:42Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_672a1d9c96a288172cb3804b,payment.created,pay_8cb8ebe66ca40b,Babatunde Logistics,3100000,NGN,2026-12-06T21:39:00Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_eed9b56947d8ffb225154c9e,payment.captured,pay_be27cfe3e72b5d,Tèmítọ́pẹ́ Fabrics,11770000,NGN,2026-12-06T21:18:52Z,8,401,2026-12-08T21:18:52Z,retrying
+evt_f8745c3d50144f976441718d,payment.created,pay_9ed38bccccaf11,Adébáyọ̀ Stores,14250000,NGN,2026-12-06T21:17:33Z,8,401,2026-12-08T21:17:33Z,retrying
+evt_b4e20a67e9c5cdc9efae5c00,payment.updated,pay_be27cfe3e72b5d,Tèmítọ́pẹ́ Fabrics,11770000,NGN,2026-12-06T21:15:26Z,8,401,2026-12-08T21:15:26Z,retrying
+evt_5f1b07e117929b00e5d72140,payment.created,pay_be27cfe3e72b5d,Tèmítọ́pẹ́ Fabrics,11770000,NGN,2026-12-06T21:10:35Z,8,401,2026-12-08T21:10:35Z,retrying
+evt_54c7374d4fc1354f38c5d396,payment.updated,pay_2023965c6037f9,Seun Tech Hub,5820000,NGN,2026-12-06T20:10:39Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_d87536ede0702de1796cbc7a,payment.refunded,pay_e995fe882b80b5,Tèmítọ́pẹ́ Fabrics,24850000,NGN,2026-12-06T19:57:36Z,8,401,2026-12-08T19:57:36Z,retrying
+evt_1e9c559e0e598abd559c8f13,payment.captured,pay_e995fe882b80b5,Tèmítọ́pẹ́ Fabrics,24850000,NGN,2026-12-06T19:56:19Z,8,401,2026-12-08T19:56:19Z,retrying
+evt_4bbc15171894e52e19c8fbe4,payment.updated,pay_e995fe882b80b5,Tèmítọ́pẹ́ Fabrics,24850000,NGN,2026-12-06T19:49:49Z,8,401,2026-12-08T19:49:49Z,retrying
+evt_0e6f71c1647695f24a3bbe1f,payment.created,pay_e995fe882b80b5,Tèmítọ́pẹ́ Fabrics,24850000,NGN,2026-12-06T19:48:26Z,8,401,2026-12-08T19:48:26Z,retrying
+evt_6f314984fd24f78ec60724bf,payment.refunded,pay_f41ddc40aec353,Ìbàdàn Prints,13090000,NGN,2026-12-06T19:47:26Z,8,401,2026-12-08T19:47:26Z,retrying
+evt_c29baaae6308c617a7192f53,payment.created,pay_40711a516c7770,Zainab Beauty,24250000,NGN,2026-12-06T19:44:00Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_a42650e5ebd2fc208943e891,payment.captured,pay_f41ddc40aec353,Ìbàdàn Prints,13090000,NGN,2026-12-06T19:42:34Z,8,401,2026-12-08T19:42:34Z,retrying
+evt_828a5b743c343e5c85a2c3e5,payment.updated,pay_f41ddc40aec353,Ìbàdàn Prints,13090000,NGN,2026-12-06T19:34:27Z,8,401,2026-12-08T19:34:27Z,retrying
+evt_c3c8232c36adfc75ded52ee5,payment.created,pay_f41ddc40aec353,Ìbàdàn Prints,13090000,NGN,2026-12-06T19:32:25Z,8,401,2026-12-08T19:32:25Z,retrying
+evt_2290f08fe1eb5528e1277731,payment.captured,pay_f27b1cebd783eb,Ifeoma Textiles,13960000,NGN,2026-12-06T19:30:30Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_79141f23951c0b1cae76b32b,payment.captured,pay_761e667091baf9,Tèmítọ́pẹ́ Fabrics,4650000,NGN,2026-12-06T18:16:03Z,8,401,2026-12-08T18:16:03Z,retrying
+evt_444843e798e7cdf125d5c0eb,payment.updated,pay_761e667091baf9,Tèmítọ́pẹ́ Fabrics,4650000,NGN,2026-12-06T18:11:53Z,8,401,2026-12-08T18:11:53Z,retrying
+evt_88b523f6496e0c64d1889f92,payment.created,pay_761e667091baf9,Tèmítọ́pẹ́ Fabrics,4650000,NGN,2026-12-06T18:08:38Z,8,401,2026-12-08T18:08:38Z,retrying
+evt_df0e81fe61ec89f4a5e141c2,payment.created,pay_500924919f3548,Adébáyọ̀ Stores,9320000,NGN,2026-12-06T17:29:49Z,8,401,2026-12-08T17:29:49Z,retrying
+evt_1af6955e299fa7495dc3ea66,payment.captured,pay_89074e0b4b15db,Adébáyọ̀ Stores,14420000,NGN,2026-12-06T17:01:08Z,8,401,2026-12-08T17:01:08Z,retrying
+evt_8a6b8983a81e25262d06dd9c,payment.updated,pay_89074e0b4b15db,Adébáyọ̀ Stores,14420000,NGN,2026-12-06T17:00:38Z,8,401,2026-12-08T17:00:38Z,retrying
+evt_8de743ad4ad8f93ba0c9bd93,payment.updated,pay_89074e0b4b15db,Adébáyọ̀ Stores,14420000,NGN,2026-12-06T16:58:18Z,8,401,2026-12-08T16:58:18Z,retrying
+evt_72e8ad1688483a715f28a93f,payment.created,pay_89074e0b4b15db,Adébáyọ̀ Stores,14420000,NGN,2026-12-06T16:54:01Z,8,401,2026-12-08T16:54:01Z,retrying
+evt_6f4c36aace1ca8719b4f708c,payment.captured,pay_cb6bf85c860449,Ngozi Pharmacy,1210000,NGN,2026-12-06T16:17:41Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_23f3300ad39354847b045cf5,payment.created,pay_cb6bf85c860449,Ngozi Pharmacy,1210000,NGN,2026-12-06T16:13:04Z,4,200,,delivered on attempt 4 (earlier: timeout)
+evt_ffe3e41fd299d030ac112550,payment.updated,pay_e8a5826cf16201,Babatunde Logistics,24310000,NGN,2026-12-06T15:57:31Z,4,200,,delivered on attempt 4 (earlier: timeout)
+evt_48c615d4ed3c2beaa9b84975,payment.created,pay_9d2589934e1cd9,Ifeoma Textiles,7020000,NGN,2026-12-06T15:49:09Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_6f177367504ee638a640b8e8,payment.captured,pay_a364531bf13c61,Ifeoma Textiles,15720000,NGN,2026-12-06T15:20:50Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_d17e1321fb3e7d6b2bdf9a52,payment.created,pay_a364531bf13c61,Ifeoma Textiles,15720000,NGN,2026-12-06T15:17:12Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_c831faea107162b22d09d9d1,payment.updated,pay_dd2c215b9eff88,Chukwuemeka Motors,18010000,NGN,2026-12-06T14:20:09Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_934f90d46d0c87ad2d6d42f7,payment.refunded,pay_73b5b304f3efc9,Adébáyọ̀ Stores,18790000,NGN,2026-12-06T13:19:43Z,8,401,2026-12-08T13:19:43Z,retrying
+evt_27f3a396c817c40f532c3c66,payment.captured,pay_73b5b304f3efc9,Adébáyọ̀ Stores,18790000,NGN,2026-12-06T13:19:02Z,8,401,2026-12-08T13:19:02Z,retrying
+evt_b4bc0680aeb68683acf0d2c5,payment.updated,pay_73b5b304f3efc9,Adébáyọ̀ Stores,18790000,NGN,2026-12-06T13:17:53Z,8,401,2026-12-08T13:17:53Z,retrying
+evt_3a0d98cfca01619f50159a29,payment.created,pay_73b5b304f3efc9,Adébáyọ̀ Stores,18790000,NGN,2026-12-06T13:11:02Z,8,401,2026-12-08T13:11:02Z,retrying
+evt_a76e11f5c10691879ef8eaad,payment.refunded,pay_683fb817a6a24a,Ìbàdàn Prints,1400000,NGN,2026-12-06T13:08:58Z,8,401,2026-12-08T13:08:58Z,retrying
+evt_5bfb2c9d56bf3242bbf87848,payment.captured,pay_683fb817a6a24a,Ìbàdàn Prints,1400000,NGN,2026-12-06T13:02:40Z,8,401,2026-12-08T13:02:40Z,retrying
+evt_6f5cd866024d6dfe001b7cbc,payment.updated,pay_683fb817a6a24a,Ìbàdàn Prints,1400000,NGN,2026-12-06T12:56:35Z,8,401,2026-12-08T12:56:35Z,retrying
+evt_e023891e19a63f9ed9bafdbc,payment.created,pay_683fb817a6a24a,Ìbàdàn Prints,1400000,NGN,2026-12-06T12:49:50Z,8,401,2026-12-08T12:49:50Z,retrying
+evt_c69a6aa44295055d4418f2b4,payment.captured,pay_3f22c67fdb6df3,Ìbàdàn Prints,11660000,NGN,2026-12-06T12:41:57Z,8,401,2026-12-08T12:41:57Z,retrying
+evt_b33f24896640754801ddd9ba,payment.updated,pay_3f22c67fdb6df3,Ìbàdàn Prints,11660000,NGN,2026-12-06T12:40:42Z,8,401,2026-12-08T12:40:42Z,retrying
+evt_3c5bd35f81044f5f2f762876,payment.updated,pay_3f22c67fdb6df3,Ìbàdàn Prints,11660000,NGN,2026-12-06T12:33:53Z,8,401,2026-12-08T12:33:53Z,retrying
+evt_7f8adb963507421a760c49d0,payment.created,pay_3f22c67fdb6df3,Ìbàdàn Prints,11660000,NGN,2026-12-06T12:28:49Z,8,401,2026-12-08T12:28:49Z,retrying
+evt_606d9b828682d4f1f71a6bd0,payment.refunded,pay_676a18a02ccba8,Halima Grains,13950000,NGN,2026-12-06T12:08:56Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_da402a7db6f994a6e36e209b,payment.created,pay_6b16320d212f80,Tèmítọ́pẹ́ Fabrics,20180000,NGN,2026-12-06T11:26:03Z,8,401,2026-12-08T11:26:03Z,retrying
+evt_ddb06fdd1abe40855dc502b0,payment.failed,pay_189380f6e6a863,Tèmítọ́pẹ́ Fabrics,11120000,NGN,2026-12-06T10:46:39Z,8,401,2026-12-08T10:46:39Z,retrying
+evt_d0ce26a66e817e076a1e3604,payment.updated,pay_189380f6e6a863,Tèmítọ́pẹ́ Fabrics,11120000,NGN,2026-12-06T10:42:33Z,8,401,2026-12-08T10:42:33Z,retrying
+evt_b7a7f5e7e9ffab7bc1d86994,payment.captured,pay_63553934da9490,Ọlámídé Foods,23770000,NGN,2026-12-06T10:41:34Z,8,401,2026-12-08T10:41:34Z,retrying
+evt_fbaf950fa75407e1d1a18773,payment.updated,pay_63553934da9490,Ọlámídé Foods,23770000,NGN,2026-12-06T10:34:17Z,8,401,2026-12-08T10:34:17Z,retrying
+evt_2aa4697459906f40d64d2d31,payment.created,pay_189380f6e6a863,Tèmítọ́pẹ́ Fabrics,11120000,NGN,2026-12-06T10:34:11Z,8,401,2026-12-08T10:34:11Z,retrying
+evt_0886e223aa21da83d9c7f6ce,payment.created,pay_63553934da9490,Ọlámídé Foods,23770000,NGN,2026-12-06T10:32:06Z,8,401,2026-12-08T10:32:06Z,retrying
+evt_d642c7b5b22c33b3c8ca5051,payment.created,pay_a296fdc8ad9d67,Ọlámídé Foods,11840000,NGN,2026-12-06T10:27:10Z,8,401,2026-12-08T10:27:10Z,retrying
+evt_9922f8347a31634ea0845428,payment.captured,pay_85e343388df6a2,Tèmítọ́pẹ́ Fabrics,1060000,NGN,2026-12-06T09:47:47Z,8,401,2026-12-08T09:47:47Z,retrying
+evt_2be51330c3b922c4d0c3f9ba,payment.updated,pay_85e343388df6a2,Tèmítọ́pẹ́ Fabrics,1060000,NGN,2026-12-06T09:45:06Z,8,401,2026-12-08T09:45:06Z,retrying
+evt_3f198fe55046bf1f564cb31e,payment.created,pay_85e343388df6a2,Tèmítọ́pẹ́ Fabrics,1060000,NGN,2026-12-06T09:36:11Z,8,401,2026-12-08T09:36:11Z,retrying
+evt_27ec6e09a5bdbaa4f5582b2d,payment.failed,pay_3290a3f3ae5c49,Ọlámídé Foods,6940000,NGN,2026-12-06T08:41:02Z,8,401,2026-12-08T08:41:02Z,retrying
+evt_4bc97d978c104d0027bd62a8,payment.updated,pay_3290a3f3ae5c49,Ọlámídé Foods,6940000,NGN,2026-12-06T08:35:28Z,8,401,2026-12-08T08:35:28Z,retrying
+evt_e1a15225e1090d5c7a80d20b,payment.created,pay_3290a3f3ae5c49,Ọlámídé Foods,6940000,NGN,2026-12-06T08:31:37Z,8,401,2026-12-08T08:31:37Z,retrying
+evt_248431bc2081d0aed6abe65b,payment.captured,pay_4e0d098cbeaee2,Ọlámídé Foods,23010000,NGN,2026-12-06T08:14:06Z,8,401,2026-12-08T08:14:06Z,retrying
+evt_4ce4839313cd3692b212f9d2,payment.updated,pay_4e0d098cbeaee2,Ọlámídé Foods,23010000,NGN,2026-12-06T08:09:25Z,8,401,2026-12-08T08:09:25Z,retrying
+evt_1f70c3ed8603870f440bd589,payment.created,pay_4e0d098cbeaee2,Ọlámídé Foods,23010000,NGN,2026-12-06T08:02:44Z,8,401,2026-12-08T08:02:44Z,retrying
+evt_3f35d0c3c4f23c085b4770aa,payment.failed,pay_91a366249a128a,Ọlámídé Foods,18060000,NGN,2026-12-06T07:38:21Z,9,401,2026-12-08T23:38:21Z,retrying
+evt_168db3015e490609cb84475d,payment.created,pay_91a366249a128a,Ọlámídé Foods,18060000,NGN,2026-12-06T07:30:27Z,9,401,2026-12-08T23:30:27Z,retrying
+evt_931ffd19c7f5b53dfbd9c768,payment.failed,pay_dde7d4e57ea255,Kelechi Farms,4500000,NGN,2026-12-06T07:11:28Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_b2549694f082f0fdfaa0f123,payment.captured,pay_5cfc1729722d4e,Ifeoma Textiles,23550000,NGN,2026-12-06T06:21:15Z,4,200,,delivered on attempt 4 (earlier: timeout)
+evt_b7df56423ac494f4bcba44ed,payment.updated,pay_df1d6d9678dc6b,Kelechi Farms,7510000,NGN,2026-12-06T06:12:53Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_6b1903e3160527c0f8452e6a,payment.captured,pay_6fbc8b4acb73ea,Chukwuemeka Motors,15710000,NGN,2026-12-06T06:09:53Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_12adb610a4ef37ad42ec07a8,payment.captured,pay_b09e7de4608ec9,Ìbàdàn Prints,460000,NGN,2026-12-06T06:07:29Z,9,401,2026-12-08T22:07:29Z,retrying
+evt_f2e87c59c19bb01af307af1e,payment.updated,pay_6fbc8b4acb73ea,Chukwuemeka Motors,15710000,NGN,2026-12-06T06:01:39Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_732c5717a677124662139bfa,payment.updated,pay_b09e7de4608ec9,Ìbàdàn Prints,460000,NGN,2026-12-06T06:00:24Z,9,401,2026-12-08T22:00:24Z,retrying
+evt_5af04d21f1b9bff96fd07488,payment.created,pay_b09e7de4608ec9,Ìbàdàn Prints,460000,NGN,2026-12-06T05:51:37Z,9,401,2026-12-08T21:51:37Z,retrying
+evt_3c83d32deec67f0f4aa3f62d,payment.refunded,pay_a59db8cd1ea6a0,Adébáyọ̀ Stores,13160000,NGN,2026-12-06T04:45:19Z,9,401,2026-12-08T20:45:19Z,retrying
+evt_6e4a3fd77fe311131a76a370,payment.captured,pay_a59db8cd1ea6a0,Adébáyọ̀ Stores,13160000,NGN,2026-12-06T04:44:24Z,9,401,2026-12-08T20:44:24Z,retrying
+evt_95025b715b7cc24b2852cee8,payment.updated,pay_a59db8cd1ea6a0,Adébáyọ̀ Stores,13160000,NGN,2026-12-06T04:40:10Z,9,401,2026-12-08T20:40:10Z,retrying
+evt_f15285ba082d5d0a744a556c,payment.created,pay_a59db8cd1ea6a0,Adébáyọ̀ Stores,13160000,NGN,2026-12-06T04:38:12Z,9,401,2026-12-08T20:38:12Z,retrying
+evt_fe12dc7fa216ea2d75c6f73a,payment.created,pay_5f633dfec54c30,Kelechi Farms,4060000,NGN,2026-12-06T04:06:34Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_ae419201b2d6f2b8995ba99c,payment.captured,pay_84a2505d047c75,Adébáyọ̀ Stores,4000000,NGN,2026-12-06T03:23:34Z,9,401,2026-12-08T19:23:34Z,retrying
+evt_cbbdc55be3731921a5f92f88,payment.updated,pay_84a2505d047c75,Adébáyọ̀ Stores,4000000,NGN,2026-12-06T03:16:50Z,9,401,2026-12-08T19:16:50Z,retrying
+evt_fff49801f40ed2f09ad29060,payment.created,pay_84a2505d047c75,Adébáyọ̀ Stores,4000000,NGN,2026-12-06T03:15:04Z,9,401,2026-12-08T19:15:04Z,retrying
+evt_9a7659df79293756c94fcf23,payment.failed,pay_509d6afc7a5f90,Ìbàdàn Prints,1280000,NGN,2026-12-06T03:14:04Z,9,401,2026-12-08T19:14:04Z,retrying
+evt_c765232ac5d8c4ebac1a58f1,payment.created,pay_c262586dd85009,Ifeoma Textiles,14620000,NGN,2026-12-06T03:10:12Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_37485fa269de620d8eaa32e4,payment.created,pay_509d6afc7a5f90,Ìbàdàn Prints,1280000,NGN,2026-12-06T03:08:35Z,9,401,2026-12-08T19:08:35Z,retrying
+evt_b0d13d7346bad8e207585662,payment.captured,pay_b35f31b1de021a,Fúnmiláyọ̀ Bakery,8850000,NGN,2026-12-06T02:26:13Z,9,401,2026-12-08T18:26:13Z,retrying
+evt_931332e36c5a8b3c01469ccc,payment.updated,pay_b35f31b1de021a,Fúnmiláyọ̀ Bakery,8850000,NGN,2026-12-06T02:17:26Z,9,401,2026-12-08T18:17:26Z,retrying
+evt_e9afab64e29a5fbe880357f1,payment.updated,pay_b35f31b1de021a,Fúnmiláyọ̀ Bakery,8850000,NGN,2026-12-06T02:11:37Z,9,401,2026-12-08T18:11:37Z,retrying
+evt_83daad9bfc272d5d7d054739,payment.created,pay_b35f31b1de021a,Fúnmiláyọ̀ Bakery,8850000,NGN,2026-12-06T02:09:47Z,9,401,2026-12-08T18:09:47Z,retrying
+evt_e2f25bd86900a88a30fb32c1,payment.updated,pay_eeb9604c779c34,Kelechi Farms,4600000,NGN,2026-12-06T02:08:16Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_d8d0af92e25b033b37f728b2,payment.refunded,pay_9e8c29219ac7e2,Ọlámídé Foods,17910000,NGN,2026-12-06T01:48:25Z,9,401,2026-12-08T17:48:25Z,retrying
+evt_5c3d9354ec4b18b7c95dfe41,payment.captured,pay_9e8c29219ac7e2,Ọlámídé Foods,17910000,NGN,2026-12-06T01:45:03Z,9,401,2026-12-08T17:45:03Z,retrying
+evt_d3feb4b28df3deb8c5f7c238,payment.updated,pay_9e8c29219ac7e2,Ọlámídé Foods,17910000,NGN,2026-12-06T01:40:05Z,9,401,2026-12-08T17:40:05Z,retrying
+evt_a55010df908e9e4e0dd205dc,payment.created,pay_9e8c29219ac7e2,Ọlámídé Foods,17910000,NGN,2026-12-06T01:35:55Z,9,401,2026-12-08T17:35:55Z,retrying
+evt_4b522ed76c8758180bcfc74d,payment.failed,pay_a19c507a5cad77,Tèmítọ́pẹ́ Fabrics,11760000,NGN,2026-12-06T00:42:33Z,9,401,2026-12-08T16:42:33Z,retrying
+evt_e2d966b9867ab163ece7c91b,payment.updated,pay_a19c507a5cad77,Tèmítọ́pẹ́ Fabrics,11760000,NGN,2026-12-06T00:37:12Z,9,401,2026-12-08T16:37:12Z,retrying
+evt_71a297c4e9695d0fafec79bd,payment.created,pay_a19c507a5cad77,Tèmítọ́pẹ́ Fabrics,11760000,NGN,2026-12-06T00:30:47Z,9,401,2026-12-08T16:30:47Z,retrying
+evt_a24d1e856a054a27837f8464,payment.captured,pay_7d255fa876e8b4,Adébáyọ̀ Stores,9810000,NGN,2026-12-06T00:02:42Z,9,401,2026-12-08T16:02:42Z,retrying
+evt_a2a123cb8b1a6ac4425a3912,payment.updated,pay_7d255fa876e8b4,Adébáyọ̀ Stores,9810000,NGN,2026-12-05T23:59:55Z,9,401,2026-12-08T15:59:55Z,retrying
+evt_93d0a9254e02710f69e324cc,payment.created,pay_7d255fa876e8b4,Adébáyọ̀ Stores,9810000,NGN,2026-12-05T23:57:14Z,9,401,2026-12-08T15:57:14Z,retrying
+evt_4506c182069ce98b8facb436,payment.captured,pay_78f6dac2db6d91,Ìbàdàn Prints,8400000,NGN,2026-12-05T23:46:15Z,9,401,2026-12-08T15:46:15Z,retrying
+evt_394484ea692170205c40485f,payment.captured,pay_103fbb7bd3aa26,Tèmítọ́pẹ́ Fabrics,2170000,NGN,2026-12-05T23:40:34Z,9,401,2026-12-08T15:40:34Z,retrying
+evt_61ce479d71d8157a01398226,payment.updated,pay_78f6dac2db6d91,Ìbàdàn Prints,8400000,NGN,2026-12-05T23:38:57Z,9,401,2026-12-08T15:38:57Z,retrying
+evt_f9009210be47ff7e547f3f70,payment.created,pay_78f6dac2db6d91,Ìbàdàn Prints,8400000,NGN,2026-12-05T23:37:54Z,9,401,2026-12-08T15:37:54Z,retrying
+evt_97884b4876aecd687da85a8d,payment.updated,pay_103fbb7bd3aa26,Tèmítọ́pẹ́ Fabrics,2170000,NGN,2026-12-05T23:37:28Z,9,401,2026-12-08T15:37:28Z,retrying
+evt_f4672cd2d886577b80101393,payment.created,pay_103fbb7bd3aa26,Tèmítọ́pẹ́ Fabrics,2170000,NGN,2026-12-05T23:33:30Z,9,401,2026-12-08T15:33:30Z,retrying
+evt_377bbb7e13e052563ed2b6aa,payment.updated,pay_901fcba6797659,Ngozi Pharmacy,4560000,NGN,2026-12-05T23:04:39Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_8789106f8800aafa4e5a982d,payment.refunded,pay_b338a45f92be47,Adébáyọ̀ Stores,22430000,NGN,2026-12-05T22:55:44Z,9,401,2026-12-08T14:55:44Z,retrying
+evt_09b617a0b6c375a2525397fc,payment.captured,pay_b338a45f92be47,Adébáyọ̀ Stores,22430000,NGN,2026-12-05T22:48:00Z,9,401,2026-12-08T14:48:00Z,retrying
+evt_f54379a6091089f5805f9763,payment.updated,pay_b338a45f92be47,Adébáyọ̀ Stores,22430000,NGN,2026-12-05T22:39:28Z,9,401,2026-12-08T14:39:28Z,retrying
+evt_bfebd7bc57b8e3dce11e250a,payment.created,pay_b338a45f92be47,Adébáyọ̀ Stores,22430000,NGN,2026-12-05T22:33:15Z,9,401,2026-12-08T14:33:15Z,retrying
+evt_1dac6f8bfcdd9ec9cb830b10,payment.updated,pay_60b7b9ac9e60eb,Seun Tech Hub,6240000,NGN,2026-12-05T21:58:55Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_8edb3f30878e9b33776eb176,payment.captured,pay_a534929aab6020,Ìbàdàn Prints,16110000,NGN,2026-12-05T21:22:37Z,9,401,2026-12-08T13:22:37Z,retrying
+evt_aad65d1a00c509b57a852a35,payment.updated,pay_a534929aab6020,Ìbàdàn Prints,16110000,NGN,2026-12-05T21:14:43Z,9,401,2026-12-08T13:14:43Z,retrying
+evt_2256942c7710ef1616dbd5c9,payment.created,pay_a534929aab6020,Ìbàdàn Prints,16110000,NGN,2026-12-05T21:09:16Z,9,401,2026-12-08T13:09:16Z,retrying
+evt_0bca769060a834435bb33306,payment.captured,pay_dd4ef60b48a334,Fúnmiláyọ̀ Bakery,10730000,NGN,2026-12-05T21:07:23Z,9,401,2026-12-08T13:07:23Z,retrying
+evt_4101f5597782672905883faa,payment.created,pay_588328e2e2a634,Chukwuemeka Motors,12180000,NGN,2026-12-05T21:05:59Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_ed58eaab03a70509d9c81cd3,payment.captured,pay_da2ebc39d876d0,Fúnmiláyọ̀ Bakery,12100000,NGN,2026-12-05T21:05:06Z,9,401,2026-12-08T13:05:06Z,retrying
+evt_0701f4a9348d28dd2b1131ee,payment.updated,pay_da2ebc39d876d0,Fúnmiláyọ̀ Bakery,12100000,NGN,2026-12-05T21:04:18Z,9,401,2026-12-08T13:04:18Z,retrying
+evt_965b7d09f52636d02a05a621,payment.created,pay_da2ebc39d876d0,Fúnmiláyọ̀ Bakery,12100000,NGN,2026-12-05T21:03:24Z,9,401,2026-12-08T13:03:24Z,retrying
+evt_f2bfe40b46fc69b1b6df12d2,payment.updated,pay_dd4ef60b48a334,Fúnmiláyọ̀ Bakery,10730000,NGN,2026-12-05T21:00:02Z,9,401,2026-12-08T13:00:02Z,retrying
+evt_432346efd1fec7958f745f22,payment.created,pay_dd4ef60b48a334,Fúnmiláyọ̀ Bakery,10730000,NGN,2026-12-05T20:59:32Z,9,401,2026-12-08T12:59:32Z,retrying
+evt_7340badaaf43d369d835c494,payment.captured,pay_d3c18e9885eadf,Tèmítọ́pẹ́ Fabrics,19440000,NGN,2026-12-05T20:50:21Z,9,401,2026-12-08T12:50:21Z,retrying
+evt_f5dad16e82bcaea31174368e,payment.updated,pay_d3c18e9885eadf,Tèmítọ́pẹ́ Fabrics,19440000,NGN,2026-12-05T20:42:38Z,9,401,2026-12-08T12:42:38Z,retrying
+evt_b7aebf59bc1f54e378588824,payment.created,pay_d3c18e9885eadf,Tèmítọ́pẹ́ Fabrics,19440000,NGN,2026-12-05T20:40:29Z,9,401,2026-12-08T12:40:29Z,retrying
+evt_34252bbd931414ff9ea8f269,payment.failed,pay_d87648a8b8e0a2,Ìbàdàn Prints,8760000,NGN,2026-12-05T20:30:56Z,9,401,2026-12-08T12:30:56Z,retrying
+evt_5938be270af798a3e6051ed4,payment.created,pay_d87648a8b8e0a2,Ìbàdàn Prints,8760000,NGN,2026-12-05T20:22:01Z,9,401,2026-12-08T12:22:01Z,retrying
+evt_3d887a14b95dae555df215a2,payment.captured,pay_4b1129cda7d727,Fúnmiláyọ̀ Bakery,19130000,NGN,2026-12-05T19:35:37Z,9,401,2026-12-08T11:35:37Z,retrying
+evt_809fe7cacb97867a68fed701,payment.updated,pay_4b1129cda7d727,Fúnmiláyọ̀ Bakery,19130000,NGN,2026-12-05T19:31:25Z,9,401,2026-12-08T11:31:25Z,retrying
+evt_3a7ba050ff6c88b914634dfb,payment.created,pay_4b1129cda7d727,Fúnmiláyọ̀ Bakery,19130000,NGN,2026-12-05T19:28:05Z,9,401,2026-12-08T11:28:05Z,retrying
+evt_406b4d1f8bee3e57f768f0ff,payment.refunded,pay_e4cc6537c21716,Tèmítọ́pẹ́ Fabrics,7360000,NGN,2026-12-05T19:00:23Z,9,401,2026-12-08T11:00:23Z,retrying
+evt_aa4a0b91936c8cfe8e0f9793,payment.captured,pay_e4cc6537c21716,Tèmítọ́pẹ́ Fabrics,7360000,NGN,2026-12-05T18:57:47Z,9,401,2026-12-08T10:57:47Z,retrying
+evt_b594e425ec457fe9a1c240c4,payment.updated,pay_e4cc6537c21716,Tèmítọ́pẹ́ Fabrics,7360000,NGN,2026-12-05T18:52:41Z,9,401,2026-12-08T10:52:41Z,retrying
+evt_5ff2d8632ef15cd2dda3ebc1,payment.created,pay_e4cc6537c21716,Tèmítọ́pẹ́ Fabrics,7360000,NGN,2026-12-05T18:48:38Z,9,401,2026-12-08T10:48:38Z,retrying
+evt_9d81c9f5978543f836a55537,payment.captured,pay_6f3ac674d5949c,Ifeoma Textiles,4650000,NGN,2026-12-05T18:26:35Z,3,200,,delivered on attempt 3 (earlier: timeout)
+evt_d67e164577bef6b0e53d2d06,payment.updated,pay_6f3ac674d5949c,Ifeoma Textiles,4650000,NGN,2026-12-05T18:22:30Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_24ea6851e0d3342c759b2254,payment.created,pay_eafa8268fddb4d,Ifeoma Textiles,19470000,NGN,2026-12-05T18:05:55Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_4a86c63cfa7ad37b0affd110,payment.refunded,pay_543f3d4b5a93d4,Adébáyọ̀ Stores,19790000,NGN,2026-12-05T17:52:27Z,9,401,2026-12-08T09:52:27Z,retrying
+evt_e65a23861ae5f9fb0096ebb5,payment.captured,pay_543f3d4b5a93d4,Adébáyọ̀ Stores,19790000,NGN,2026-12-05T17:49:44Z,9,401,2026-12-08T09:49:44Z,retrying
+evt_9be528ffae590bc321caf093,payment.updated,pay_543f3d4b5a93d4,Adébáyọ̀ Stores,19790000,NGN,2026-12-05T17:49:20Z,9,401,2026-12-08T09:49:20Z,retrying
+evt_ddf6c3532b1e2816baa16786,payment.created,pay_543f3d4b5a93d4,Adébáyọ̀ Stores,19790000,NGN,2026-12-05T17:46:36Z,9,401,2026-12-08T09:46:36Z,retrying
+evt_3ab0aa0f60738453dcb72ebe,payment.updated,pay_6e92dad24ade0d,Chukwuemeka Motors,13190000,NGN,2026-12-05T17:40:53Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_df9f3f76c4bd7d4205a94e4b,payment.captured,pay_8c62b5ec5c17ba,Adébáyọ̀ Stores,240000,NGN,2026-12-05T17:12:45Z,9,401,2026-12-08T09:12:45Z,retrying
+evt_f98525285f28277a3a092d6d,payment.updated,pay_8c62b5ec5c17ba,Adébáyọ̀ Stores,240000,NGN,2026-12-05T17:12:19Z,9,401,2026-12-08T09:12:19Z,retrying
+evt_5d13f8fa1471006f068b6701,payment.captured,pay_7a556b31b68870,Emeka Electronics,1850000,NGN,2026-12-05T17:09:02Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_efbc671445b1ae7afecfe59d,payment.created,pay_8c62b5ec5c17ba,Adébáyọ̀ Stores,240000,NGN,2026-12-05T17:06:52Z,9,401,2026-12-08T09:06:52Z,retrying
+evt_71f5ad65709b57f2bb64b749,payment.refunded,pay_d9fe9cbfcbc89d,Fúnmiláyọ̀ Bakery,19800000,NGN,2026-12-05T16:26:51Z,9,401,2026-12-08T08:26:51Z,retrying
+evt_96229ed7c2d80bdce3f142ff,payment.captured,pay_d9fe9cbfcbc89d,Fúnmiláyọ̀ Bakery,19800000,NGN,2026-12-05T16:26:21Z,9,401,2026-12-08T08:26:21Z,retrying
+evt_bad7a05bd3be7bd80df6abc5,payment.updated,pay_d9fe9cbfcbc89d,Fúnmiláyọ̀ Bakery,19800000,NGN,2026-12-05T16:20:57Z,9,401,2026-12-08T08:20:57Z,retrying
+evt_a34c764ea5ed256e945e5de5,payment.created,pay_d9fe9cbfcbc89d,Fúnmiláyọ̀ Bakery,19800000,NGN,2026-12-05T16:17:12Z,9,401,2026-12-08T08:17:12Z,retrying
+evt_c7c17c7ae6e8843f600aff47,payment.captured,pay_5128efb9d102fb,Ìbàdàn Prints,23100000,NGN,2026-12-05T16:12:17Z,9,401,2026-12-08T08:12:17Z,retrying
+evt_9ebd15f294c9555710f8457f,payment.captured,pay_44d004152e5c62,Zainab Beauty,1700000,NGN,2026-12-05T16:11:26Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_bca2871283183284facfa805,payment.updated,pay_44d004152e5c62,Zainab Beauty,1700000,NGN,2026-12-05T16:07:21Z,4,200,,delivered on attempt 4 (earlier: timeout)
+evt_732c6cf64e1df0383399c83f,payment.updated,pay_5128efb9d102fb,Ìbàdàn Prints,23100000,NGN,2026-12-05T16:06:26Z,9,401,2026-12-08T08:06:26Z,retrying
+evt_1b3bce00501aacb4f43396cc,payment.created,pay_5128efb9d102fb,Ìbàdàn Prints,23100000,NGN,2026-12-05T16:05:34Z,9,401,2026-12-08T08:05:34Z,retrying
+evt_72fd7a6983afdfdcc63c6a47,payment.captured,pay_ed9c110ebe16d1,Ìbàdàn Prints,9250000,NGN,2026-12-05T13:48:04Z,10,401,2026-12-08T13:44:44Z,retrying
+evt_adeada7bc6aca88845226421,payment.updated,pay_ed9c110ebe16d1,Ìbàdàn Prints,9250000,NGN,2026-12-05T13:46:21Z,10,401,2026-12-08T13:43:01Z,retrying
+evt_eb08ef4ce994730c97e81fe8,payment.created,pay_ed9c110ebe16d1,Ìbàdàn Prints,9250000,NGN,2026-12-05T13:42:26Z,10,401,2026-12-08T13:39:06Z,retrying
+evt_c7da34a5e773b81750335c8d,payment.captured,pay_ca7f2e7cbe62e1,Fúnmiláyọ̀ Bakery,13060000,NGN,2026-12-05T12:04:12Z,10,401,2026-12-08T12:00:52Z,retrying
+evt_faddd300d083fe49f9d864b7,payment.updated,pay_ca7f2e7cbe62e1,Fúnmiláyọ̀ Bakery,13060000,NGN,2026-12-05T11:58:28Z,10,401,2026-12-08T11:55:08Z,retrying
+evt_41d41f800a5446bd2f5928e5,payment.created,pay_ca7f2e7cbe62e1,Fúnmiláyọ̀ Bakery,13060000,NGN,2026-12-05T11:57:45Z,10,401,2026-12-08T11:54:25Z,retrying
+evt_b55a6ebd33d0b406ace5cbd0,payment.captured,pay_8765f57f76d7aa,Zainab Beauty,10370000,NGN,2026-12-05T11:20:18Z,2,200,,delivered on attempt 2 (earlier: timeout)
+evt_113864d9f82f1e037ffeef31,payment.updated,pay_8765f57f76d7aa,Zainab Beauty,10370000,NGN,2026-12-05T11:13:51Z,4,200,,delivered on attempt 4 (earlier: timeout)
+evt_3241115023bfc85d2583170e,payment.failed,pay_7781c28c8b9fcf,Ọlámídé Foods,4730000,NGN,2026-12-05T10:31:42Z,10,401,2026-12-08T10:28:22Z,retrying
+evt_60a5d6298523340e4420772e,payment.updated,pay_7781c28c8b9fcf,Ọlámídé Foods,4730000,NGN,2026-12-05T10:28:01Z,10,401,2026-12-08T10:24:41Z,retrying
+evt_788561e4883a272e02ac7feb,payment.created,pay_7781c28c8b9fcf,Ọlámídé Foods,4730000,NGN,2026-12-05T10:23:46Z,10,401,2026-12-08T10:20:26Z,retrying
+evt_a48e443ebe283d1f8194d8d5,payment.captured,pay_c37d13db722274,Tèmítọ́pẹ́ Fabrics,141000,NGN,2026-12-05T04:38:53Z,11,401,,failed (retries exhausted)
+evt_d89ef4eea8c689cb3d2b1681,payment.created,pay_c37d13db722274,Tèmítọ́pẹ́ Fabrics,141000,NGN,2026-12-05T04:31:33Z,11,401,,failed (retries exhausted)
+evt_bd9f5fc4edad40b42f05adeb,payment.captured,pay_3d8acaeada70fe,Tèmítọ́pẹ́ Fabrics,788000,NGN,2026-12-05T03:59:32Z,11,401,,failed (retries exhausted)
+evt_0cf70e59f9f007d04bf4e62d,payment.created,pay_3d8acaeada70fe,Tèmítọ́pẹ́ Fabrics,788000,NGN,2026-12-05T03:52:48Z,11,401,,failed (retries exhausted)
+evt_c5778d540c92da9710b7ad74,payment.captured,pay_82a1a671f470b0,Ìbàdàn Prints,573000,NGN,2026-12-05T03:33:05Z,11,401,,failed (retries exhausted)
+evt_d2b21086de1749072ab22c45,payment.created,pay_82a1a671f470b0,Ìbàdàn Prints,573000,NGN,2026-12-05T03:28:59Z,11,401,,failed (retries exhausted)
+evt_8b053bcaf936a252a455a864,payment.captured,pay_69372bf2ececd9,Ọlámídé Foods,372000,NGN,2026-12-05T02:13:38Z,11,401,,failed (retries exhausted)
+evt_1e8cfbd9f63f99910096899d,payment.created,pay_69372bf2ececd9,Ọlámídé Foods,372000,NGN,2026-12-05T02:10:06Z,11,401,,failed (retries exhausted)
+evt_c2587cb1092d390826e020ea,payment.captured,pay_663adc07bbc66a,Adébáyọ̀ Stores,679000,NGN,2026-12-04T19:38:30Z,11,401,,failed (retries exhausted)
+evt_96b13cd2d555fae49e5b82a0,payment.created,pay_663adc07bbc66a,Adébáyọ̀ Stores,679000,NGN,2026-12-04T19:33:44Z,11,401,,failed (retries exhausted)
+evt_9bafe5c6f3311044e3ed2a00,payment.captured,pay_07454250f98e36,Ọlámídé Foods,555000,NGN,2026-12-04T17:32:53Z,11,401,,failed (retries exhausted)
+evt_d532be01f491e03e1c0ef908,payment.created,pay_07454250f98e36,Ọlámídé Foods,555000,NGN,2026-12-04T17:23:06Z,11,401,,failed (retries exhausted)
+evt_da81f6437bf3220a97fae9d3,payment.captured,pay_a059aeb97e0a17,Tèmítọ́pẹ́ Fabrics,775000,NGN,2026-12-04T14:02:40Z,11,401,,failed (retries exhausted)
+evt_9922d91872885c2d04b2b0fc,payment.created,pay_a059aeb97e0a17,Tèmítọ́pẹ́ Fabrics,775000,NGN,2026-12-04T13:56:19Z,11,401,,failed (retries exhausted)

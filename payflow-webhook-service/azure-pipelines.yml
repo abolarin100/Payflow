@@ -1,0 +1,60 @@
+trigger:
+  branches:
+    include:
+      - main
+
+pr:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  NODE_VERSION: '26.x'
+  npm_config_cache: $(Pipeline.Workspace)/.npm
+
+stages:
+  - stage: Lint
+    displayName: Lint and type-check
+    jobs:
+      - job: typecheck
+        displayName: tsc --noEmit
+        steps:
+          - task: NodeTool@0
+            inputs:
+              versionSpec: $(NODE_VERSION)
+            displayName: Use Node $(NODE_VERSION)
+          - task: Cache@2
+            inputs:
+              key: 'npm | "$(Agent.OS)" | package-lock.json'
+              path: $(npm_config_cache)
+            displayName: Cache npm
+          - script: npm ci
+            displayName: npm ci
+          - script: npm run lint
+            displayName: Type-check
+
+  - stage: UnitTest
+    displayName: Unit tests
+    dependsOn: Lint
+    jobs:
+      - job: unit
+        displayName: jest (unit)
+        steps:
+          - task: NodeTool@0
+            inputs:
+              versionSpec: $(NODE_VERSION)
+            displayName: Use Node $(NODE_VERSION)
+          - task: Cache@2
+            inputs:
+              key: 'npm | "$(Agent.OS)" | package-lock.json'
+              path: $(npm_config_cache)
+            displayName: Cache npm
+          - script: npm ci
+            displayName: npm ci
+          - script: npm run test:unit -- --ci
+            displayName: Run unit tests
+
+  # TODO(FIN-2291): integration tests need Postgres, so they only run on laptops for now.
